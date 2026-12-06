@@ -32,12 +32,6 @@ AlphaEarth-only models improved macro F1 over the corresponding Sentinel-2 basel
 
 ![Spatial holdout macro F1](figures/01_macro_f1_intervals.png)
 
-## Study area and publication figures
-
-The integrated notebook calls `src/study_area.py` and `src/improve_plots.py` after model mapping. Existing model results can be reused (set `RETRAIN=True` for a fresh run). The study-area script validates the observed coordinate convention X = 10 × col − 5, Y = 10 × row + 5 against up to 5,000 raster pixels and checks sample locations against the buffered Census county boundary. It creates a four-panel locator, crop sample and CDL reference figure plus a separate CDL map (600 DPI PNG and PDF), and local GeoPackages. The county outline is a simplified 2018 Census visualization boundary, not a replacement for the GEE sampling boundary. Grid north and projected scale bars are used.
-
-After running, copy `00_Study_Area.png` and other desired publication figures from the Drive results folder into `figures/`. The study-area figure itself is not bundled because the original exported sample CSV and GeoTIFF are not available here. Statistical figures are already included. The raster maps are CDL-conditioned, not independent crop discovery.
-
 ## References and attribution
 - Brown et al. (2025), AlphaEarth Foundations: https://doi.org/10.48550/arXiv.2507.22291
 - Google/Google DeepMind Satellite Embedding V1 (CC BY 4.0): https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL
