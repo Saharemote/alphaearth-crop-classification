@@ -1,6 +1,6 @@
 # AlphaEarth vs Sentinel-2: Spatial Crop Classification Benchmark
 
-A reproducible downstream classification experiment in Twin Falls County, Idaho (2024). **Status: 2024 benchmark completed; study-area figure generation pending on local exports.**
+A reproducible downstream classification experiment in Twin Falls County, Idaho (2024). 
 
 ## Question
 Does adding annual satellite embeddings improve agreement with USDA CDL in spatially held-out blocks compared with seasonal Sentinel-2 features?
